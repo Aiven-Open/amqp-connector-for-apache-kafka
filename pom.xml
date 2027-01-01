@@ -115,7 +115,7 @@
 
   <properties>
     <latestRelease>0.2.0</latestRelease>
-    <doxia.version>2.1.0</doxia.version>
+    <doxia.version>2.2.0</doxia.version>
     <huxhorn.sulky.version>8.3.0</huxhorn.sulky.version>
     <proton.version>1.4.0</proton.version>
     <jackson.version>2.22.4</jackson.version>
